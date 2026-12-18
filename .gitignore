@@ -1,0 +1,21 @@
+# Proprietary PDK and library files 
+*.lib 
+*.lef 
+*.tf 
+*.captbl 
+*.qrc 
+*.gds 
+*.oas 
+libs/ 
+# Cadence databases and logs 
+*.enc 
+*.enc.dat/ 
+*.dat/ 
+*.db 
+*.log 
+*.logv 
+*.cmd 
+.cadence/ 
+cds.lib 
+# OS files 
+Thumbs.db 
